@@ -47,6 +47,7 @@ Please read the [Contributing Guidelines](./contributing.md) before contributing
   - [Attention Deficit Hyperactivity Disorder](#attention-deficit-hyperactivity-disorder-adhd)
   - [Autism Spectrum Disorder](#autism-spectrum-disorder-asd)
   - [Post Traumatic Stress Disorder](#post-traumatic-stress-disorder-ptsd)
+- [Interactive Resources](#interactive-resources)
 
 ## Aphorisms / Adages / Epigrams
 
@@ -630,6 +631,10 @@ develop PTSD than others.
 [R: ptsd.va.gov](https://www.ptsd.va.gov/public/PTSD-overview/basics/what-is-ptsd.asp)
 
 ***
+
+## Interactive Resources
+
+- [Psychology Laws Awesome](https://github.com/daligao/psychology-laws-awesome) - Interactive quiz covering 40 psychology laws and cognitive biases — including Murphy's Law, Dunning-Kruger, Bystander Effect, Sunk Cost, and more. Read a real-world scenario, identify the law, see the explanation.
 
 ## License
 
